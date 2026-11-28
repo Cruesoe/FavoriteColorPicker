@@ -7,11 +7,7 @@ using Verse;
 
 namespace FavoriteColorPicker;
 
-/// <summary>
-/// Bio Tab+ skips vanilla CharacterCardUtility.DoTopStack and draws its own
-/// identity-tag swatch, which has no click handler. While those tags draw,
-/// treat a rounded rect in the pawn's favorite color as the picker button.
-/// </summary>
+/// <summary>Bio Tab+ draws its own identity-tag swatch with no click handler; while those tags draw, a rounded rect in the pawn's favorite color acts as the picker button.</summary>
 [HarmonyPatch]
 public static class Patch_BioTabPlus_DrawIdentityTags
 {
