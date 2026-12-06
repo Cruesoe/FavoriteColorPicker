@@ -9,10 +9,7 @@ using Verse;
 
 namespace FavoriteColorPicker;
 
-/// <summary>
-/// Vanilla draws the Bio-tab favorite-color square inside a compiler-generated
-/// stack-element drawer. Patch that drawer so the square is a button.
-/// </summary>
+/// <summary>Makes the Bio tab's favorite-color square, drawn by a compiler-generated stack-element drawer, a button.</summary>
 [HarmonyPatch]
 public static class Patch_FavoriteColorBox
 {

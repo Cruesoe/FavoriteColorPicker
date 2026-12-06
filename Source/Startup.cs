@@ -8,6 +8,6 @@ public static class Startup
 {
     static Startup()
     {
-        new Harmony("cruesoe.favoritecolorpicker").PatchAll();
+        new Harmony("cruesoe.favoritecolorpicker").PatchAll(typeof(Startup).Assembly);
     }
 }
