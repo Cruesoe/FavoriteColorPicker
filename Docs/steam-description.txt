@@ -12,3 +12,6 @@ I used to do this in Character Editor, but it's a lot of clicking for something 
 [h2]Compatibility[/h2]
 Supports Bio Tab+.
 Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
